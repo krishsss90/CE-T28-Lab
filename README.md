@@ -19,3 +19,8 @@ Learning Objectives
 Conclusion
 
 This course helps me improve my computer skills and gain practical knowledge.
+
+My Learning Experience
+
+I learned how to create a GitHub repository,
+add files, and understand version contro
